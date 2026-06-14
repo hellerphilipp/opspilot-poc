@@ -1,1 +1,63 @@
+# Byte-compiled / optimized files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python tooling
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# IDEs
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environment variables / secrets
 .env
+.env.*
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+
+# SQLite databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Vector store data
+storage/*.db
+storage/*.sqlite
+storage/*.sqlite3
+
+# Test and prod instruction data (raw
+storage/documents
+
+# Logs
+logs/
+*.log
+
+# Generated embeddings/indexes
+storage/index/
+storage/vectorstore/
+
+# PydanticAI / local agent artifacts (if added later)
+.runs/
+.traces/
+
+# Temporary files
+tmp/
+temp/
